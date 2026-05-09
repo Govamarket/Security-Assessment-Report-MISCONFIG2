@@ -64,6 +64,7 @@ An administrative interface was accessible without sufficient access restriction
 
 ### Evidence 1 — Sensitive Data Exposed via Server Configuration Panel
 
+
 <div>
   <img width="949" height="436" alt="admin w" src="https://github.com/user-attachments/assets/d6758c80-e264-4c93-aa3b-caf7c6cd5272" />
 
@@ -85,12 +86,16 @@ The administrative interface exposed a **server configuration page** leaking hig
 
 ---
 
+
 ### Evidence 2 — Successful Authentication via Burp Suite (Default Credentials)
+
 
 <div>
   <img width="1366" height="729" alt="bur mis" src="https://github.com/user-attachments/assets/18aa8034-2a2b-4d2f-8029-4fa696c18d93" />
 
 </div>
+
+---
 
 Using **Burp Suite Repeater**, a login request was crafted with default credentials:
 
@@ -113,12 +118,14 @@ The server returned:
 
 ---
 
+
 ### Evidence 3 — Active Administrator Sessions Dashboard
 
 <div>
   <img width="953" height="528" alt="mone" src="https://github.com/user-attachments/assets/7c4d6df9-a8e8-410c-a03c-a796d0071cf1" />
 
 </div>
+
 
 After login, the admin panel revealed a **System Statistics dashboard** showing:
 
